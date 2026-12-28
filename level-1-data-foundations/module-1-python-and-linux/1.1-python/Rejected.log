@@ -1,0 +1,6 @@
+Line 3 | Customer ID: Q2 | Reason: Units must be a positive whole number
+Line 5 | Customer ID: Q1 | Reason: Duplicate ID: Q1
+Line 6 | Customer ID: Q4 | Reason: Units must be a positive whole number
+Line 8 | Customer ID: Q6 | Reason: Missing ID or alias
+Line 10 | Customer ID: Q8 | Reason: Units must be a positive whole number
+Line 12 | Customer ID: Q10 | Reason: Units must be a positive whole number
