@@ -1,0 +1,5 @@
+customer_id,firstname,lastname,email,city
+CUST001,Arun,Kumar,arun@example.com,Chennai
+CUST002,Priya,Rajan,priya@example.com,Hosur
+CUST003,Ravi,Shankar,,Salem
+CUST005,Kumar,Mani,kumar@example.com,Madurai

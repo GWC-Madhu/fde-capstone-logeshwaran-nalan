@@ -1,0 +1,6 @@
+customer_id,total_orders,total_purchase
+CUST001,25,12500.00
+CUST002,10,5000.00
+CUST003,8,4000.00
+CUST004,3,1500.00
+CUST005,0,0.00
